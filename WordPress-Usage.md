@@ -1,4 +1,4 @@
-## WordPress Usage
+
 **_Enter Wordpress editing page:_**
 http://www.ncrpd.org/wp-login.php or http://www.ncrpd.org/login
 
@@ -11,7 +11,7 @@ https://web.wpi.edu/webapps/wordpress/delete77.html
 
 **_Adding to Main Menu:_**
 http://www.wpbeginner.com/beginners-guide/how-to-add-navigation-menu-in-wordpress-beginners-guide/ <br>
-* __Select the “external” (primary menu)
+* Select the “external” (primary menu)
 
 **_Adding to Board Meetings/Agenda Menu:_**
 * See “Adding to Main Menu”, but instead of selecting “external (primary menu)”. 
