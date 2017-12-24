@@ -1,0 +1,3 @@
+## Welcome to the NCRPD_website wiki!
+
+NCRPD is a Local Government Agency (Special District) providing Recreation and Parks services to the North Monterey County area including the communities of Castroville, Moss Landing, Oak Hills and parts of Elkhorn and Prunedale, along with the surrounding rural community. NCRPD opperates the North County Recreation Center, Cato-Phillips Park, Crane Street Park, Japanese School Park, Rancho Moro Cojo Park and the Moro Cojo Nature Trails.
