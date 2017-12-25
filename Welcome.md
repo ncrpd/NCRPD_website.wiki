@@ -6,6 +6,8 @@ NCRPD is a Local Government Agency (Special District) providing Recreation and P
 
 ***
 
+<h1 style="text-align:center !important;" align="center">Fall 2017 Team</h1>
+
 ### Organization’s Needs from Service Learners
 The service requested by North County Recreation and Park is for the improvement of the website’s design. The previous service learners were able to bring the organization’s website is in need of updates to bring it to speed with current technology. However, they would like a complete redesign of the website's layout, styling, and services it provides.
 
