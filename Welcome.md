@@ -2,7 +2,7 @@ NCRPD is a Local Government Agency (Special District) providing Recreation and P
 
     * Name: North County Recreation and Park District
     * Address: 11261 Crane St, Castroville, CA 95012
-    * Website: [http://www.ncrpd.org](http://www.ncrpd.org)
+    * Website: http://www.ncrpd.org 
 
 ***
 
