@@ -1,3 +1,8 @@
+### Login
+
+http://www.ncrpd.org/wp-login.php _**or**_ http://www.ncrpd.org/login
+
+### WordPress Usage
 
 **_Enter Wordpress editing page:_**
 http://www.ncrpd.org/wp-login.php or http://www.ncrpd.org/login
